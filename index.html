@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>THE SKINLY </title>
+    </head>
+    <header>
+        
+        <h1> THE SKINLY</h1><br>
+        <h3><i>~Where the glow starts~</i></h3>
+        <nav class="navbar">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Bestsellers</a>
+            <a href="#">Routine</a>
+        </nav>
+        
+    </header>
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+        .navbar{
+            margin-top: 20px;
+            justify-content: center;
+            display: flex;
+            gap: 30px;
+        }
+        .navbar a{
+            text-decoration: none;
+            color: #333;
+            font-weight: bold;
+            padding: 8px 18px;
+            border-radius: 20px;
+            transition:  all 0.3s ease;
+        }
+        .navbar a:hover{
+            color: white;
+            background-color: #8bb3a8;
+        }
+        body{
+            color:#333 ;
+            background-color: beige;
+            line-height: 1.1;
+        }
+        header{
+            text-align: center;
+            background-color: lightpink;
+            padding: 60px 20px;
+        }
+        .btn{
+            font-weight: bold;
+            display: inline;
+            background-color: #8bb3a8;
+            padding: 5px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+
+        }
+        section {
+            padding: 60px 20px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+        .features {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .feature-card {
+            background-color: white;
+            padding: 25px;
+            width: 280px;
+            text-align: center;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+        .products {
+            display: flex;
+            gap: 20px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .product-card {
+            background-color: white;
+            width: 260px;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            text-align: center;
+            transition: transform 0.3s;
+            
+        }
+        .product-card:hover {
+            transform: translateY(-8px);
+        }
+        
+        .product-img {
+            width: 100%;
+            height: 180px;
+            border-radius: 10px;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+        .product-img img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+
+
+        .price {
+            color: #8bb3a8;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .routine {
+            display: flex;
+            gap: 30px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .routine-box {
+            background-color: white;
+            padding: 25px;
+            width: 300px;
+            border-radius: 15px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+        }
+
+        .routine-box h3 {
+            margin-bottom: 15px;
+            color: #8bb3a8;
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+        
+    </style>
+<body>
+        
+        
+    <section>
+        <h2>Why to choose skinly?</h2>
+    <div class="features">
+        <div class="feature-card">
+            <h2>Natural Ingredients.</h2>
+            <p>Made with skin loving plant-based ingredients.</p>
+        </div>
+        <div class="feature-card">
+            <h2>Dermatologist Inspired.</h2>
+            <p>Carefully formulated for safe daily use.</p>
+        </div>
+        <div class="feature-card">
+            <h2>Suitable for all skin profiles.</h2>
+            <p>Gentle formula suitable for everyone.</p>
+        </div>
+    </section>
+    <section>
+        <h2>Our Bestsellers</h2>
+
+        <div class="products">
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="images/cleanser.jpg" alt="Cleanser">
+                </div>
+                <h3>Hydrating Cleanser</h3>
+                <p>Softly cleanses without drying your skin</p>
+                <p class="price">Rs.250</p>
+                <a href="#"class="btn">Add to cart </a>
+            </div>
+            <div class="product-card">
+               <div class="product-img">
+                <img src="images/moisturizer.jpg" alt="Moisturizer">
+                
+               </div> 
+               <h3>Daily Moisturizer</h3>
+                <p>Locks in moisture all day long in your skin</p>
+                <p class="price">Rs.300</p>
+                <a href="#"class="btn">Add to cart </a>
+            </div>
+            <div class="product-card">
+                <div class="product-img">
+                    <img src="images/serum.jpg" alt="Serum">    
+                </div>
+                <h3>Glow Serum</h3>
+                <p>Boosts radiance and smooths the texture</p>
+                <p class="price">Rs.450</p>
+                <a href="#"class="btn">Add to cart </a>
+            </div>
+        </div>
+    </section>
+    <section>
+        <h2>Daily skincare routine</h2>
+        <div class="routine">
+            <div>
+                <h3>Morning routine</h3><br>
+                <ol class="routine-box">
+                    1.Cleanser<br>
+                    2.Serum<br>
+                    3.Moisturizer
+                </ol><br>
+                <h3>Night Rountine</h3><br>
+                <ol class="routine-box">
+                    1.Cleanser<br>
+                    2.Repair Serum<br>
+                    3.Night Serum
+                </ol>
+            </div>
+        </div>
+    </section>
+    <footer>
+    <p>© 2026 Skinly. Made with love 💖</p>
+  </footer>
+    </body>
+</html>
